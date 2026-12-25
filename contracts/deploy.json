@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "QuadTreasury020b",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "founder_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
